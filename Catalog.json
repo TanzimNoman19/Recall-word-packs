@@ -4,11 +4,34 @@
     {
       "id": "word_smart_1",
       "title": "Word Smart 1",
-      "wordCount": 833,
       "version": 1,
-      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/word_smart_1.json",
-      "imagesZipUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/word_smart_1_images.zip",
-      "imagesSizeMb": 18.5
+      "sizeKb": 342,
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_word_smart_1.json",
+      "imagesZipUrl": null
+    },
+    {
+      "id": "word_smart_2",
+      "title": "Word Smart 2",
+      "version": 1,
+      "sizeKb": 291,
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_word_smart_2.json",
+      "imagesZipUrl": null
+    },
+    {
+      "id": "gregmat",
+      "title": "GregMat",
+      "version": 1,
+      "sizeKb": 366,
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_gregmat.json",
+      "imagesZipUrl": null
+    },
+    {
+      "id": "live_mcq",
+      "title": "Live MCQ",
+      "version": 1,
+      "sizeKb": 195,
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_live_mcq.json",
+      "imagesZipUrl": null
     }
   ]
 }
