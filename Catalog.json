@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "word_smart_1",
+      "title": "Word Smart 1",
+      "wordCount": 833,
+      "version": 1,
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/word_smart_1.json",
+      "imagesZipUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/word_smart_1_images.zip",
+      "imagesSizeMb": 18.5
+    }
+  ]
+}
