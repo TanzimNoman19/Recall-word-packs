@@ -6,7 +6,7 @@
       "title": "Word Smart 1",
       "version": 1,
       "sizeKb": 342,
-      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_word_smart_1.json",
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/V1/recall_word_smart_1.json",
       "imagesZipUrl": null
     },
     {
@@ -14,7 +14,7 @@
       "title": "Word Smart 2",
       "version": 1,
       "sizeKb": 291,
-      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_word_smart_2.json",
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/V1/recall_word_smart_2.json",
       "imagesZipUrl": null
     },
     {
@@ -22,7 +22,7 @@
       "title": "GregMat",
       "version": 1,
       "sizeKb": 366,
-      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_gregmat.json",
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/V1/recall_gregmat.json",
       "imagesZipUrl": null
     },
     {
@@ -30,7 +30,15 @@
       "title": "Live MCQ",
       "version": 1,
       "sizeKb": 195,
-      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/v1/recall_live_mcq.json",
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/V1/recall_live_mcq.json",
+      "imagesZipUrl": null
+    },
+    {
+      "id": "barrons_333",
+      "title": "Barron's 333",
+      "version": 1,
+      "sizeKb": 139,
+      "wordsUrl": "https://github.com/TanzimNoman19/Recall-word-packs/releases/download/V1/recall_barrons_333.json",
       "imagesZipUrl": null
     }
   ]
